@@ -35,7 +35,7 @@ for page in range(1, 20):
 df = pd.DataFrame(all_data)
 
 
-save_path = "sithum8363/new_classifiaction_bert"
+save_path = "sithum8363/bert-news-int8-lora"
 
 bert_model = BertForSequenceClassification.from_pretrained(
     save_path,
